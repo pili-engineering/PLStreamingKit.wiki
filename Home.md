@@ -63,7 +63,7 @@ PLStreamingKit 不包括摄像头、麦克风等设备相关的资源获取，�
 ##3.2 前置条件
 
 - 已注册七牛账号
-- 通过 pili@qiniu.com 申请并已开通直播权限
+- 通过[官网](https://portal.qiniu.com)申请并已开通直播权限
 
 <a name="3.3"></a>
 ##3.3 版本升级须知

@@ -22,6 +22,7 @@
 	 - 5.3 [流状态获取](https://github.com/pili-engineering/PLStreamingKit/wiki/5-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#5.3)
 	 - 5.4 [视频滤镜渲染](https://github.com/pili-engineering/PLStreamingKit/wiki/5-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#5.4)
 	 - 5.5 [网络异常处理](https://github.com/pili-engineering/PLStreamingKit/wiki/5-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#5.5)
+         - 5.6 [水印和美颜](https://github.com/pili-engineering/PLStreamingKit/wiki/5-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#5.5)
 - 6 [功能说明](https://github.com/pili-engineering/PLStreamingKit/wiki/6-%E7%9F%A5%E8%AF%86%E7%9A%84%E8%A1%A5%E5%85%85%E4%B8%8E%E5%BB%BA%E8%AE%AE)
 	 - 6.1 [丢帧策略](https://github.com/pili-engineering/PLStreamingKit/wiki/6-%E7%9F%A5%E8%AF%86%E7%9A%84%E8%A1%A5%E5%85%85%E4%B8%8E%E5%BB%BA%E8%AE%AE#6.1)
 - 7 [API查询](https://github.com/pili-engineering/PLStreamingKit/wiki/7-API%E5%8F%82%E8%80%83)
